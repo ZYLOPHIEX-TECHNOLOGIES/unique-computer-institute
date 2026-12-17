@@ -1,0 +1,24 @@
+{
+  "name": "ucti-erp-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "frontend:dev": "vite .. --host 127.0.0.1",
+    "frontend:build": "vite build --config vite.config.js"
+  },
+  "dependencies": {
+    "@neon/auth": "^0.9.0",
+    "@neon/functions": "^0.11.0",
+    "jose": "^6.3.1",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
+}

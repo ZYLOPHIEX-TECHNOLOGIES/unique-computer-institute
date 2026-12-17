@@ -1,0 +1,60 @@
+
+# ===============================
+# ENVIRONMENT & SECRETS
+# ===============================
+.env
+.env.*
+!.env.example
+.env.local
+*.pem
+*.key
+
+# ===============================
+# NODE DEPENDENCIES
+# ===============================
+node_modules/
+backend/node_modules/
+
+# ===============================
+# BUILD OUTPUTS
+# ===============================
+dist/
+dist-frontend/
+backend/dist/
+backend/dist-frontend/
+
+# ===============================
+# LOGS
+# ===============================
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ===============================
+# CLOUDFLARE / DEPLOYMENT
+# ===============================
+.wrangler/
+.dev.vars
+
+# ===============================
+# EDITORS & OPERATING SYSTEM
+# ===============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===============================
+# TEMPORARY FILES
+# ===============================
+*.tmp
+*.bak
+*.swp
+
+# Neon local project metadata
+backend/.neon
+
+# Local API test data
+backend/test-admission.json
